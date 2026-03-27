@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body>
+    <main>
+      <h1 class="text-3xl font-bold text-center mb-5">Bài tập JS buổi 5</h1>
+
+      <!-- Bài 1: Tính điểm tuyển sinh -->
+      <section class="bg-gray-100 rounded-lg shadow-lg p-6 m-20">
+        <h2 class="text-xl font-bold mb-5">Bài 1: Tính điểm tuyển sinh</h2>
+        <form id="formXetTuyen" class="space-y-4">
+          <div>
+            <label class="block font-medium mb-1">Điểm chuẩn</label>
+            <input
+              id="diemChuan"
+              type="number"
+              step="0.1"
+              name="diemChuan"
+              class="w-full border rounded-sm px-3 py-2"
+              placeholder="Mời nhập điểm chuẩn"
+              required
+            />
+            <p id="errorDiemChuan" class="hidden text-red-400"></p>
+          </div>
+
+          <div class="grid grid-cols-3 gap-4">
+            <div>
+              <label class="block font-medium mb-1">Điểm môn 1</label>
+              <input
+                id="diemMon1"
+                type="number"
+                step="0.1"
+                name="diemMon1"
+                class="w-full border rounded-sm px-3 py-2"
+                placeholder="Mời nhập điểm môn 1"
+                required
+              />
+              <p id="errorDiem1" class="hidden text-red-400"></p>
+            </div>
+
+            <div>
+              <label class="block font-medium mb-1">Điểm môn 2</label>
+              <input
+                id="diemMon2"
+                type="number"
+                step="0.1"
+                name="diemMon2"
+                class="w-full border rounded-sm px-3 py-2"
+                placeholder="Mời nhập điểm môn 2"
+                required
+              />
+              <p id="errorDiem2" class="hidden text-red-400"></p>
+            </div>
+
+            <div>
+              <label class="block font-medium mb-1">Điểm môn 3</label>
+              <input
+                id="diemMon3"
+                type="number"
+                step="0.1"
+                name="diemMon3"
+                class="w-full border rounded-sm px-3 py-2"
+                placeholder="Mời nhập điểm môn 3"
+                required
+              />
+              <p id="errorDiem3" class="hidden text-red-400"></p>
+            </div>
+          </div>
+          <!-- Khu vực - đối tượng  -->
+          <div class="grid grid-cols-2 gap-4">
+            <div>
+              <label class="block font-medium mb-1">Khu vực</label>
+              <select
+                name="khuVuc"
+                id="khuVuc"
+                class="w-full border rounded-sm px-3 py-2"
+                required
+              >
+                <option value="">Mời chọn khu vực</option>
+                <option value="A">Khu vực A</option>
+                <option value="B">Khu vực B</option>
+                <option value="C">Khu vực C</option>
+              </select>
+            </div>
+            <div>
+              <label class="block font-medium mb-1">Đối tượng</label>
+              <select
+                name="doiTuong"
+                id="doiTuong"
+                class="w-full border rounded-sm px-3 py-2"
+                required
+              >
+                <option value="">Mời chọn đối tượng</option>
+                <option value="1">Đối tượng 1</option>
+                <option value="2">Đối tượng 2</option>
+                <option value="3">Đối tượng 3</option>
+              </select>
+            </div>
+          </div>
+
+          <button
+            type="submit"
+            class="bg-green-400 hover:bg-green-500 rounded-md px-3 py-2"
+            id="btntinhDiem"
+          >
+            Tính điểm trung bình
+          </button>
+        </form>
+      </section>
+
+      <!-- Bài 2: Tính tiền điện-->
+      <section class="bg-gray-100 rounded-lg shadow-lg p-6 m-20">
+        <h2 class="text-xl font-bold mb-5">Bài 2: Tính tiền điện</h2>
+        <form id="formTienDien" class="space-y-4">
+          <div>
+            <label class="block font-medium mb-1">Tên người dùng</label>
+            <input
+              id="tenNguoiDung"
+              type="text"
+              name="tenNguoiDung"
+              class="w-full border rounded-sm px-3 py-2"
+              placeholder="Mời nhập tên người dùng"
+              required
+            />
+            <p id="errorTen" class="hidden text-red-400"></p>
+          </div>
+          <div>
+            <label class="block font-medium mb-1">Số Kw điện tiêu thụ</label>
+            <input
+              id="kwDien"
+              type="number"
+              step="0.1"
+              name="kwDien"
+              class="w-full border rounded-sm px-3 py-2"
+              placeholder="Mời nhập Kw điện tiêu thụ"
+              required
+            />
+            <p id="errorKw" class="hidden text-red-400"></p>
+          </div>
+          <button
+            type="submit"
+            class="bg-yellow-400 hover:bg-yellow-500 rounded-md px-3 py-2"
+            id="btntinhTienDien"
+          >
+            Tính tiền điện
+          </button>
+        </form>
+      </section>
+
+      <!-- Bài 3: TÍNH THUẾ THU NHẬP CÁ NHÂN -->
+      <section class="bg-gray-100 rounded-lg shadow-lg p-6 m-20">
+        <h2 class="text-xl font-bold mb-5">
+          Bài 3: TÍNH THUẾ THU NHẬP CÁ NHÂN
+        </h2>
+        <form id="formTienThue" class="space-y-4">
+          <div>
+            <label class="block font-medium mb-1">Họ và tên</label>
+            <input
+              id="hoTen"
+              type="text"
+              name="hoTen"
+              class="w-full border rounded-sm px-3 py-2"
+              placeholder="Mời nhập họ và tên"
+              required
+            />
+            <p id="errorhoTen" class="hidden text-red-400"></p>
+          </div>
+          <div class="grid grid-cols-2 gap-4">
+            <div>
+              <label class="block font-medium mb-1">Tổng thu nhập năm</label>
+              <input
+                id="thuNhap"
+                type="number"
+                step="0.1"
+                name="thuNhap"
+                class="w-full border rounded-sm px-3 py-2"
+                placeholder="Mời nhập tổng thu nhập năm"
+                required
+              />
+              <p id="errorthuNhap" class="hidden text-red-400"></p>
+            </div>
+            <div>
+              <label class="block font-medium mb-1">Số người phụ thuộc</label>
+              <input
+                id="nguoiPhuThuoc"
+                type="number"
+                step="0.1"
+                name="nguoiPhuThuoc"
+                class="w-full border rounded-sm px-3 py-2"
+                placeholder="Mời nhập số người phụ thuộc"
+                required
+              />
+              <p id="errornguoiPhuThuoc" class="hidden text-red-400"></p>
+            </div>
+          </div>
+          <button
+            type="submit"
+            class="bg-blue-400 hover:bg-blue-500 rounded-md px-3 py-2"
+            id="btntinhThue"
+          >
+            Tính thuế thu nhập cá nhân
+          </button>
+        </form>
+      </section>
+
+      <!-- Bài 4: TÍNH TIỀN CÁP -->
+      <section class="bg-gray-100 rounded-lg shadow-lg p-6 m-20">
+        <h2 class="text-xl font-bold mb-5">Bài 4: TÍNH TIỀN CÁP</h2>
+
+        <form id="formTienCap" class="space-y-4">
+          <!-- Mã khách hàng -->
+          <div>
+            <label class="block font-medium mb-1">Mã khách hàng</label>
+            <input
+              id="maKH"
+              type="text"
+              class="w-full border rounded-sm px-3 py-2"
+              placeholder="Mời nhập mã khách hàng"
+              required
+            />
+            <p id="errormaKH" class="hidden text-red-400 text-sm mt-1"></p>
+          </div>
+
+          <!-- Loại khách hàng -->
+          <div>
+            <label class="block font-medium mb-1">Loại khách hàng</label>
+            <select id="loaiKH" class="w-full border rounded-sm px-3 py-2">
+              <option value="">-- Chọn loại khách hàng --</option>
+              <option value="nhaDan">Nhà dân</option>
+              <option value="doanhNghiep">Doanh nghiệp</option>
+            </select>
+            <p id="errorloaiKH" class="hidden text-red-400 text-sm mt-1"></p>
+          </div>
+
+          <!-- Số kết nối (PHẢI BỌC DIV NÀY) -->
+          <div id="groupSoKetNoi" class="hidden">
+            <label class="block font-medium mb-1">Số kết nối</label>
+            <input
+              id="soKetNoi"
+              type="number"
+              min="1"
+              class="w-full border rounded-sm px-3 py-2"
+              placeholder="Chỉ áp dụng cho doanh nghiệp"
+              disabled
+            />
+            <p id="errorsoKetNoi" class="hidden text-red-400 text-sm mt-1"></p>
+          </div>
+
+          <!-- Số kênh cao cấp -->
+          <div>
+            <label class="block font-medium mb-1">Số kênh cao cấp</label>
+            <input
+              id="soKenh"
+              type="number"
+              min="0"
+              class="w-full border rounded-sm px-3 py-2"
+              placeholder="Mời nhập số kênh"
+              required
+            />
+            <p id="errorsoKenh" class="hidden text-red-400 text-sm mt-1"></p>
+          </div>
+
+          <!-- Button -->
+          <button
+            type="submit"
+            class="bg-orange-400 hover:bg-orange-500 text-white font-medium rounded-md px-4 py-2"
+          >
+            Tính tiền cáp
+          </button>
+
+          <!-- Kết quả -->
+          <div
+            id="ketQuaTienCap"
+            class="hidden mt-4 p-3 bg-green-100 text-green-700 rounded-md font-semibold"
+          ></div>
+        </form>
+      </section>
+    </main>
+  </body>
+
+  <script src="./js/bai1.js"></script>
+  <script src="./js/bai2.js"></script>
+  <script src="./js/bai3.js"></script>
+  <script src="./js/bai4.js"></script>
+</html>
