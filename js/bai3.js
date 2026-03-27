@@ -57,8 +57,8 @@ element3.form.addEventListener("submit", (e) => {
     element3.inputnguoiPhuThuoc.value
   )
 
-  const isValid = validationInput3(hoTen, thuNhap, nguoiPhuThuoc);
-  if (!isValid) return;
+  const isValid = validationInput3(hoTen, thuNhap, nguoiPhuThuoc)
+  if (!isValid) return
 
   const tntt = tinhThuNhapChiuThue(
     thuNhap,
@@ -66,13 +66,13 @@ element3.form.addEventListener("submit", (e) => {
   );
 
   if (tntt <= 0) {
-    alert("Không cần đóng thuế");
-    return;
+    alert("Không cần đóng thuế")
+    return
   }
 
-  const thue = tinhThue(tntt);
+  const thue = tinhThue(tntt)
 
   alert(
     `${hoTen} phải trả thuế: ${thue.toFixed(2)} triệu VND`
-  );
-});
+  )
+})

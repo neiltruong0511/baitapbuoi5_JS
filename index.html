@@ -7,7 +7,7 @@
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
   </head>
   <body>
-    <main>
+    <main class="p-25">
       <h1 class="text-3xl font-bold text-center mb-5">Bài tập JS buổi 5</h1>
 
       <!-- Bài 1: Tính điểm tuyển sinh -->
@@ -213,7 +213,6 @@
         <h2 class="text-xl font-bold mb-5">Bài 4: TÍNH TIỀN CÁP</h2>
 
         <form id="formTienCap" class="space-y-4">
-          <!-- Mã khách hàng -->
           <div>
             <label class="block font-medium mb-1">Mã khách hàng</label>
             <input
@@ -237,7 +236,7 @@
             <p id="errorloaiKH" class="hidden text-red-400 text-sm mt-1"></p>
           </div>
 
-          <!-- Số kết nối (PHẢI BỌC DIV NÀY) -->
+          <!-- Số kết nối (chỉ hiện khi chọn doanh nghiệp) -->
           <div id="groupSoKetNoi" class="hidden">
             <label class="block font-medium mb-1">Số kết nối</label>
             <input
@@ -274,10 +273,10 @@
           </button>
 
           <!-- Kết quả -->
-          <div
+          <p
             id="ketQuaTienCap"
             class="hidden mt-4 p-3 bg-green-100 text-green-700 rounded-md font-semibold"
-          ></div>
+          ></p>
         </form>
       </section>
     </main>

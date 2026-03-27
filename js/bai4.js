@@ -40,25 +40,25 @@ const validateCap = (maKH, loaiKH, soKenh, soKetNoi) => {
 
   if (!maKH.trim()) {
     element4.errormaKH.innerText = "Vui lòng nhập mã khách hàng"
-    element4.errormaKH.classList.remove("hidden");
+    element4.errormaKH.classList.remove("hidden")
     isValid = false
   }
 
 
   if (!loaiKH) {
-    element4.errorloaiKH.innerText = "Vui lòng chọn loại khách hàng";
-    element4.errorloaiKH.classList.remove("hidden");
+    element4.errorloaiKH.innerText = "Vui lòng chọn loại khách hàng"
+    element4.errorloaiKH.classList.remove("hidden")
     isValid = false
   }
 
 
   if (isNaN(soKenh)) {
-    element4.errorsoKenh.innerText = "Vui lòng nhập số kênh";
-    element4.errorsoKenh.classList.remove("hidden");
+    element4.errorsoKenh.innerText = "Vui lòng nhập số kênh"
+    element4.errorsoKenh.classList.remove("hidden")
     isValid = false
   } else if (soKenh < 0) {
-    element4.errorsoKenh.innerText = "Số kênh không hợp lệ";
-    element4.errorsoKenh.classList.remove("hidden");
+    element4.errorsoKenh.innerText = "Số kênh không hợp lệ"
+    element4.errorsoKenh.classList.remove("hidden")
     isValid = false
   }
 
@@ -70,8 +70,8 @@ const validateCap = (maKH, loaiKH, soKenh, soKetNoi) => {
       !Number.isInteger(soKetNoi)
     ) {
       element4.errorsoKetNoi.innerText =
-        "Số kết nối không hợp lệ";
-      element4.errorsoKetNoi.classList.remove("hidden");
+        "Số kết nối không hợp lệ"
+      element4.errorsoKetNoi.classList.remove("hidden")
       isValid = false;
     }
   }
